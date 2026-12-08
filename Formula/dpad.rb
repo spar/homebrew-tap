@@ -2,28 +2,28 @@
 class Dpad < Formula
   desc "Stop juggling docker ps, stats and logs. A terminal UI for Docker and Podman"
   homepage "https://github.com/spar/dpad"
-  version "0.32.2"
+  version "0.33.0"
   license "GPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/spar/dpad/releases/download/v0.32.2/dpad-darwin-arm64.tar.gz"
-      sha256 "8900ebc9be42a2a398dae27311ead50a8f4ce96e476a76d7354ff0221e069a50"
+      url "https://github.com/spar/dpad/releases/download/v0.33.0/dpad-darwin-arm64.tar.gz"
+      sha256 "c7f3ec8f775f858ab1c4617cfa625bd5ad126faf2d98e79e60b9fcfa552b3614"
     end
     on_intel do
-      url "https://github.com/spar/dpad/releases/download/v0.32.2/dpad-darwin-amd64.tar.gz"
-      sha256 "19b55aef269016d6f1755afb5ec6910b0feb267bf5034f4de6ebfcb80c300e77"
+      url "https://github.com/spar/dpad/releases/download/v0.33.0/dpad-darwin-amd64.tar.gz"
+      sha256 "de75f8a5af6b702fc12986664318d45e83a3b62e7bedd6e2043bc796c43b9c6d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/spar/dpad/releases/download/v0.32.2/dpad-linux-arm64.tar.gz"
-      sha256 "8d52893409dcd5ebeb9f99bcee427ab0a2de80ce2c3a740818b44261bbf1f835"
+      url "https://github.com/spar/dpad/releases/download/v0.33.0/dpad-linux-arm64.tar.gz"
+      sha256 "75d757b437bda93153feae0be6f0c5781f8afbc5d478477d72f29b42f82f3700"
     end
     on_intel do
-      url "https://github.com/spar/dpad/releases/download/v0.32.2/dpad-linux-amd64.tar.gz"
-      sha256 "92898889e4498decaa2b117ddb01ff1b4a1a5d77dae9d9f7ee9a50f1359ffd13"
+      url "https://github.com/spar/dpad/releases/download/v0.33.0/dpad-linux-amd64.tar.gz"
+      sha256 "0e3cb07e623213669997760a804a70ffff0855bc5832b3ac87da57b19ee61ca7"
     end
   end
 
